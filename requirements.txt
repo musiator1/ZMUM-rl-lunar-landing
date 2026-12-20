@@ -1,0 +1,5 @@
+gymnasium[box2d]>=1.0
+numpy
+pandas
+matplotlib
+torch
